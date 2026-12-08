@@ -29,9 +29,10 @@ microscaler-timing = { git = "https://github.com/microscaler/microscaler-observa
 [lints.clippy]
 pedantic = { level = "warn", priority = -1 }
 
-# One `may` for the whole process. may_redis (from 611620c; now 5390b28) depends on crates.io `may` and needs the microscaler
-# fork's `spsc::Receiver::recv_with_timeout`, so every consumer patches crates.io `may` to the fork. With the same pinned
-# rev in every consumer the graph holds one `may` and so one scheduler; move this rev in step with theirs. Drop when the
-# API lands in a may release.
+# One `may` for the whole process: every consumer patches crates.io `may` to the same rev of the microscaler fork, so the
+# graph holds one `may` and one scheduler (may_redis and may_postgres depend on crates.io `may`). The fork is upstream
+# master plus its own connect fixes; upstream master is ahead of crates.io (timed-out waiters drained from Semaphore,
+# SyncFlag and Condvar: may#132, a43e4bf). Move this rev in step with the other consumers'; drop the patch once a may
+# release carries what the fork does.
 [patch.crates-io]
-may = { git = "https://github.com/microscaler/may.git", rev = "a4e4c02867923b4e8703775b6620d29168d99468" }
+may = { git = "https://github.com/microscaler/may.git", rev = "d921c4bcd5ba126543fd0748d8c637c828a11de0" }
