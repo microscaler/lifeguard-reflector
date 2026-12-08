@@ -343,14 +343,12 @@ checksum = "3f9eec918d3f24069decb9af1554cad7c880e2da24a9afd88aca000531ab82c1"
 
 [[package]]
 name = "generator"
-version = "0.8.12"
+version = "0.8.13"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "ea6c6a73cd1aa4f4f00c02b109fa55d3a9d6ecc2fc4f53177b74ed6ee23b0c53"
+checksum = "66831419d9074e766421508dff218bf79d99616bc5e56e34599d3b433714a4a4"
 dependencies = [
- "cc",
  "libc",
  "log",
- "rustversion",
  "windows-core",
  "windows-sys 0.61.2",
 ]
@@ -503,8 +501,8 @@ checksum = "5d15f86d12da44cd8d4ec3c73984537eb7f4cadcb9776a575a0a8a05ca11005c"
 
 [[package]]
 name = "may"
-version = "0.3.52"
-source = "git+https://github.com/microscaler/may.git?rev=a4e4c02867923b4e8703775b6620d29168d99468#a4e4c02867923b4e8703775b6620d29168d99468"
+version = "0.3.53"
+source = "git+https://github.com/microscaler/may.git?rev=d921c4bcd5ba126543fd0748d8c637c828a11de0#d921c4bcd5ba126543fd0748d8c637c828a11de0"
 dependencies = [
  "cfg-if",
  "core_affinity",
@@ -520,7 +518,7 @@ dependencies = [
  "rustversion",
  "smallvec",
  "socket2 0.6.5",
- "windows-sys 0.61.2",
+ "windows-sys 0.101.0",
 ]
 
 [[package]]
@@ -560,7 +558,7 @@ dependencies = [
 [[package]]
 name = "may_queue"
 version = "0.2.0"
-source = "git+https://github.com/microscaler/may.git?rev=a4e4c02867923b4e8703775b6620d29168d99468#a4e4c02867923b4e8703775b6620d29168d99468"
+source = "git+https://github.com/microscaler/may.git?rev=d921c4bcd5ba126543fd0748d8c637c828a11de0#d921c4bcd5ba126543fd0748d8c637c828a11de0"
 dependencies = [
  "crossbeam-utils",
  "rustversion",
@@ -1216,6 +1214,12 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "9b39de7c7fe78858b0144c50c3fc000bab3be17d5e9b85b1053871693c7f7415"
 
 [[package]]
+name = "windows-link"
+version = "0.101.0"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "f4e57b2aae53a240c62b65069a63eaf8d5fa747f5d0d8e670c5210a98847bce4"
+
+[[package]]
 name = "windows-result"
 version = "0.100.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -1249,6 +1253,15 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "ae137229bcbd6cdf0f7b80a31df61766145077ddf49416a728b02cb3921ff3fc"
 dependencies = [
  "windows-link 0.2.1",
+]
+
+[[package]]
+name = "windows-sys"
+version = "0.101.0"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "eed2df9f5f458664c87437f6758f0d93085b06433bf66b2b84c23c19f3d2012c"
+dependencies = [
+ "windows-link 0.101.0",
 ]
 
 [[package]]
