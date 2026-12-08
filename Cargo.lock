@@ -536,7 +536,7 @@ dependencies = [
 [[package]]
 name = "may_postgres"
 version = "0.1.0"
-source = "git+https://github.com/microscaler/may_postgres.git?tag=v0.1.4#ed58f7ca4cbeba996a2b6ef5cf43d056d5861e30"
+source = "git+https://github.com/microscaler/may_postgres.git?tag=v0.1.2#1597e47a24649f1d34b25206cf4cb2c120873aa4"
 dependencies = [
  "byteorder",
  "bytes",
@@ -551,7 +551,7 @@ dependencies = [
  "rustls",
  "rustls-pemfile",
  "smallvec",
- "socket2 0.6.5",
+ "socket2 0.5.10",
  "spin",
 ]
 
@@ -1021,9 +1021,9 @@ dependencies = [
 
 [[package]]
 name = "spin"
-version = "0.12.3"
+version = "0.9.9"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "0134f9043ed38b087ac4f7d4af44c79e2c9e5094421fe3164f435ce585953b10"
+checksum = "3763264f6b73151db08c50ff20d7d8a0b8796e021cdea7ceedad07b80155fa0e"
 dependencies = [
  "lock_api 0.4.14",
 ]
